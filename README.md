@@ -41,6 +41,7 @@ This is a work in progress, so if you know of Bluesky tools that are not mention
 - **[Openvibe](https://openvibe.social/)**: Openvibe is a mobile app that consolidates multiple decentralized social networks into a single timeline. It supports platforms like Bluesky, Mastodon, Nostr, and Threads, enabling users to cross-post content and manage their social presence from one place. Openvibe aims to unify the social media experience across different networks.
 - **[Nootti](https://nootti.com/)**: Nootti is an iOS app that facilitates posting to Bluesky, Mastodon, and Nostr. It allows users to post to multiple accounts simultaneously, customize notes for each platform, attach images and videos, and supports features like drag-and-drop links, text, and images. Nootti aims to simplify the posting process across multiple platforms.
 - **[Bluesky Thread Composer](https://bluesky-thread-composer.pages.dev/)**: Bluesky Thread Composer is a tool designed to simplify the creation of threaded posts on Bluesky. It allows users to compose and split long posts into threads easily, enhancing the readability and engagement of content on the platform.
+- **[MultiPush](https://multi-push.com/bluesky)**: MultiPush schedules Bluesky posts together with Facebook, Instagram, X, Threads and LinkedIn, and finds Bluesky posts that ask for what you do, with a reply drafted in your voice for you to approve.
 
 
 ## Analytics & Stats
